@@ -1,0 +1,52 @@
+.form-container {
+    max-width: 600px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+}
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.form-control:focus, .form-select:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+.btn-custom {
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    padding: 10px 16px;
+}
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+.form-container input.id-input {
+    background-color: #f8f9fa !important; 
+    color: #007bff !important;
+    font-weight: bold !important;
+    border: 2px solid #007bff !important;
+    text-align: center !important;
+    cursor: not-allowed !important;
+}
+body {
+    background: linear-gradient(135deg, #ece9e6, #ffffff); /* Gradient nền */
+}

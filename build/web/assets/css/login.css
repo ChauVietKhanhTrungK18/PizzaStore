@@ -1,0 +1,70 @@
+body {
+    background-color: #e9ecef;
+}
+
+.card {
+    border-radius: 12px;
+    background-color: #ffffff;
+    border: none;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+h3 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.form-check-label {
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.link-secondary {
+    font-size: 14px;
+}
+
+.text-secondary {
+    color: #6c757d;
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 20px;
+    }
+    h3 {
+        font-size: 22px;
+    }
+    .form-control {
+        font-size: 14px;
+    }
+}
+    
